@@ -1,6 +1,6 @@
 {
     "name": "@wxn0brp/biome",
-    "version": "0.0.5",
+    "version": "0.0.6",
     "description": "My biome config",
     "repository": {
         "type": "git",
@@ -19,8 +19,5 @@
         "biome.json",
         "LICENSE",
         "README.md"
-    ],
-    "dependencies": {
-        "@biomejs/biome": "^2.5.10"
-    }
+    ]
 }
